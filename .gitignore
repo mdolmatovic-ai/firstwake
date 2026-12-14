@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.local
+.local-runtime
+.netlify
+node_modules
+__pycache__
+*.log
+

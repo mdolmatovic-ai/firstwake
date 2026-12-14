@@ -1,0 +1,6 @@
+{
+  "name": "firstwake", "version": "1.0.0", "private": true,
+  "description": "Trace repeated early buyers on Solana and watch new swaps.",
+  "type": "module", "engines": {"node": ">=22.12.0"},
+  "scripts": {"start": "node server.mjs", "test": "node --test", "capture": "node tools/capture.mjs"}
+}
